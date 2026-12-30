@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#060913" />
+  <meta
+    name="description"
+    content="Brawlhalla Algerian — Official community for Algerian Brawlhalla players. Tournaments, custom lobbies, and active Discord."
+  />
+
+  <title
+    id="pageTitle"
+    data-en="Brawlhalla Algerian | Official Community"
+    data-ar="براولهالا الجزائرية | المجتمع الرسمي"
+  >Brawlhalla Algerian | Official Community</title>
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <!-- ============================================================
+       طبقات الخلفية (خلفية البيسي + خلفية الجوال + تعتيم خفيف)
+       ============================================================ -->
+  <div class="bg-layer" aria-hidden="true">
+    <div class="bg-image bg-desktop"></div>
+    <div class="bg-image bg-mobile"></div>
+  </div>
+  <div class="bg-overlay" aria-hidden="true"></div>
+
+  <!-- ============================================================
+       الشريط العلوي: الشعار + زر الترجمة
+       ============================================================ -->
+  <header class="top-bar">
+    <a href="#" class="top-brand" aria-label="Brawlhalla Algerian">
+      <img src="assets/images/logo.png" alt="Brawlhalla Algerian Logo" />
+    </a>
+
+    <button
+      id="langToggle"
+      class="lang-toggle"
+      type="button"
+      aria-label="Switch to Arabic"
+      aria-pressed="false"
+    >
+      <span id="langToggleLabel">العربية</span>
+    </button>
+  </header>
+
+  <!-- ============================================================
+       المحتوى الرئيسي
+       ============================================================ -->
+  <main class="page-wrapper">
+    <div class="main-layout">
+
+      <!-- لوحة النص التعريفي -->
+      <section class="info-panel" aria-labelledby="communityTitle">
+        <div class="brand-header">
+          <img
+            src="assets/images/logo.png"
+            alt=""
+            class="brand-logo"
+            aria-hidden="true"
+          />
+          <div>
+            <h1
+              id="communityTitle"
+              class="brand-title"
+              data-en="Brawlhalla Algerian"
+              data-ar="براولهالا الجزائرية"
+            >Brawlhalla Algerian</h1>
+
+            <span
+              class="brand-subtitle"
+              data-en="Official Community"
+              data-ar="المجتمع الرسمي"
+            >Official Community</span>
+          </div>
+        </div>
+
+        <p
+          class="info-text"
+          data-en="Welcome to Brawlhalla Algerian — the home for Algerian Brawlhalla players. Whether you're grinding ranked, hosting custom lobbies, or just looking for fun matches, you've found your squad."
+          data-ar="أهلاً بك في مجتمع براولهالا الجزائرية — بيت لاعبي براولهالا في الجزائر. سواء كنت تلعب رانكد، تسوي غرف كاستم، أو تبحث عن ماتشات ممتعة، مكانك هنا."
+        >
+          Welcome to Brawlhalla Algerian — the home for Algerian Brawlhalla players. Whether you're grinding ranked, hosting custom lobbies, or just looking for fun matches, you've found your squad.
+        </p>
+
+        <ul class="feature-list">
+          <li
+            data-en="Weekly Tournaments &amp; Custom Lobbies"
+            data-ar="بطولات أسبوعية وغرف كاستم"
+          >Weekly Tournaments &amp; Custom Lobbies</li>
+
+          <li
+            data-en="Active Discord &amp; Voice Chats"
+            data-ar="ديسكورد نشط وقنوات صوتية"
+          >Active Discord &amp; Voice Chats</li>
+
+          <li
+            data-en="Friendly Community for All Ranks"
+            data-ar="مجتمع ودود لكل الرتب"
+          >Friendly Community for All Ranks</li>
+        </ul>
+
+        <!-- زر الانضمام: غيّر الرابط لرابط الديسكورد الرسمي -->
+        <a
+          href="https://discord.gg/YOUR_INVITE"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="cta-btn"
+          data-en="Join the Community"
+          data-ar="انضم للمجتمع"
+        >Join the Community</a>
+      </section>
+
+      <!-- مسرح الشخصية + الأيقونات اللي تطلع من راحة اليدين -->
+      <section
+        id="characterStage"
+        class="character-stage"
+        aria-label="Community Social Links"
+      >
+        <img
+          id="wolfAnimation"
+          class="wolf-animation"
+          src="assets/images/wolf-hero.webp"
+          alt="Brawlhalla Wolf Character"
+        />
+
+        <!-- ======================
+             اليد اليسرى في الصورة (تخرج منها 3 أيقونات)
+             ====================== -->
+        <div class="hand-group hand-right">
+
+          <!-- 1) Discord -->
+          <a
+            href="https://discord.gg/YOUR_INVITE"
+            class="social-icon"
+            data-platform="discord"
+            data-en-aria="Join our Discord"
+            data-ar-aria="انضم إلى ديسكورد"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span class="icon-label" data-en="Discord" data-ar="ديسكورد">Discord</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+              <path d="M20.317 4.369a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.099.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>
+            </svg>
+          </a>
+
+          <!-- 2) TikTok -->
+          <a
+            href="https://tiktok.com/@YOUR_ACCOUNT"
+            class="social-icon"
+            data-platform="tiktok"
+            data-en-aria="Follow us on TikTok"
+            data-ar-aria="تابعنا على تيك توك"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span class="icon-label" data-en="TikTok" data-ar="تيك توك">TikTok</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+              <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+            </svg>
+          </a>
+
+          <!-- 3) YouTube -->
+          <a
+            href="https://youtube.com/@YOUR_CHANNEL"
+            class="social-icon"
+            data-platform="youtube"
+            data-en-aria="Visit our YouTube channel"
+            data-ar-aria="زيارة قناة يوتيوب"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span class="icon-label" data-en="YouTube" data-ar="يوتيوب">YouTube</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+              <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+            </svg>
+          </a>
+
+        </div>
+
+        <!-- ======================
+             اليد اليمنى في الصورة (تخرج منها 3 أيقونات)
+             ====================== -->
+        <div class="hand-group hand-left">
+
+          <!-- 4) X / Twitter -->
+          <a
+            href="https://x.com/YOUR_ACCOUNT"
+            class="social-icon"
+            data-platform="x-twitter"
+            data-en-aria="Follow us on X"
+            data-ar-aria="تابعنا على إكس"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span class="icon-label" data-en="X (Twitter)" data-ar="إكس (تويتر)">X (Twitter)</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+              <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+            </svg>
+          </a>
+
+          <!-- 5) Instagram -->
+          <a
+            href="https://instagram.com/YOUR_ACCOUNT"
+            class="social-icon"
+            data-platform="instagram"
+            data-en-aria="Follow us on Instagram"
+            data-ar-aria="تابعنا على انستقرام"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span class="icon-label" data-en="Instagram" data-ar="انستقرام">Instagram</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/>
+            </svg>
+          </a>
+
+          <!-- 6) WhatsApp -->
+          <a
+            href="https://wa.me/YOUR_NUMBER"
+            class="social-icon"
+            data-platform="whatsapp"
+            data-en-aria="Contact us on WhatsApp"
+            data-ar-aria="تواصل معنا عبر واتساب"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span class="icon-label" data-en="WhatsApp" data-ar="واتساب">WhatsApp</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/>
+            </svg>
+          </a>
+
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- زر تخطي الأنميشن -->
+  <button
+    id="skipIntro"
+    class="skip-intro-btn"
+    type="button"
+    data-en="Skip Intro"
+    data-ar="تخطي الأنميشن"
+  >Skip Intro</button>
+
+  <!-- الفوتر -->
+  <footer class="site-footer">
+    <span
+      data-en="© 2026 Brawlhalla Algerian. Fan-made community — not affiliated with Blue Mammoth Games / Ubisoft."
+      data-ar="© 2026 براولهالا الجزائرية. مجتمع من عشاق اللعبة وغير تابع رسمياً لـ Blue Mammoth Games / Ubisoft."
+    >
+      © 2026 Brawlhalla Algerian. Fan-made community — not affiliated with Blue Mammoth Games / Ubisoft.
+    </span>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
